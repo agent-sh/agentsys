@@ -54,7 +54,7 @@ if [ -n "\$config_files" ]; then
   if ! (cd "\$REPO_ROOT" && \$AGNIX \$config_files); then
     echo ""
     echo "[ERROR] BLOCKED: agnix reported errors in the files above"
-    echo "   Fix them and push again (install agnix: npm install -g @avifen/agnix)"
+    echo "   Fix them and push again (install agnix: npm uninstall -g agnix; npm install -g @avifen/agnix)"
     exit 1
   fi
   echo "[OK] agnix found no errors"

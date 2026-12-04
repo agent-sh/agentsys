@@ -309,6 +309,8 @@ cargo install agnix-cli      # Install via Cargo
 brew tap agent-sh/agnix && brew install agnix  # Install via Homebrew
 ```
 
+If the unscoped `agnix` npm package is installed globally, run `npm uninstall -g agnix` first - both install the `agnix` command.
+
 **Why use agnix:**
 - Catch config errors before they cause agent failures
 - Enforce security best practices across your team
@@ -626,7 +628,7 @@ agentsys install deslop             # One plugin, or plugin:component for one ag
 - Node.js 22+, `gh` authenticated, and `waitfor` on `PATH`
 
 **For /agnix:**
-- [agnix CLI](https://github.com/agent-sh/agnix) installed (`npm install -g @avifen/agnix`, `cargo install agnix-cli`, or `brew tap agent-sh/agnix && brew install agnix`)
+- [agnix CLI](https://github.com/agent-sh/agnix) installed (`npm install -g @avifen/agnix`, `cargo install agnix-cli`, or `brew tap agent-sh/agnix && brew install agnix`). Remove a global unscoped `agnix` npm package first: `npm uninstall -g agnix`
 
 **Local diagnostics (optional):**
 ```bash
