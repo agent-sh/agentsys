@@ -131,7 +131,7 @@ The installer (`bin/cli.js`) automatically handles:
 
 ```bash
 # Lint the new agent with agnix
-npx agnix plugins/<plugin>/agents/new-agent.md
+npx @avifen/agnix plugins/<plugin>/agents/new-agent.md
 
 # Run tests
 npm test
@@ -141,7 +141,7 @@ npm test
 
 ```bash
 # Rebuild and install
-npm pack && npm install -g ./agentsys-*.tgz
+npm pack && npm install -g ./avifen-agentsys-*.tgz
 echo "1 2 3" | agentsys
 
 # Verify agent is installed for OpenCode

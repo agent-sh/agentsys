@@ -31,7 +31,7 @@ AgentSys supports five AI coding assistants through a unified architecture:
 ## Quick Install
 
 ```bash
-npm install -g agentsys
+npm install -g @avifen/agentsys
 agentsys
 # Select platforms: 1,2,3 for all
 ```
@@ -83,7 +83,7 @@ Plugin repos: agent-sh/{foreman,deslop,banthis,learn,agnix,skillers,
 Provides unified utilities for all platforms:
 
 ```javascript
-const { xplat } = require('agentsys/lib');
+const { xplat } = require('@avifen/agentsys/lib');
 
 // Platform detection
 xplat.detectPlatform();  // 'claude-code' | 'opencode' | 'codex-cli'
@@ -256,7 +256,7 @@ node scripts/graduate-plugin.js <plugin-name>
 
 **User update:**
 ```bash
-npm update -g agentsys
+npm update -g @avifen/agentsys
 agentsys  # Re-run installer
 ```
 

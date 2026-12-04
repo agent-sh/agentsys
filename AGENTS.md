@@ -15,7 +15,7 @@ Marketplace, installer and shared library for the agent-sh plugins. Works on Cla
    - New command, agent, skill or lib module: `checklists/new-command.md`, `checklists/new-agent.md`, `checklists/new-skill.md`, `checklists/new-lib-module.md`
    - OpenCode plugin update: `checklists/update-opencode-plugin.md`
    - `lib/repo-intel` changes: `checklists/repo-intel.md`
-7. Work is done when every item of that checklist is done. That includes linting new or changed commands, agents, skills, hooks or prompts with agnix (`npx agnix <path>`), checking OpenCode and Codex compatibility, and updating the `bin/cli.js` mappings for a new command or agent. The pre-push hook runs agnix on the changed agent configs and blocks the push on an error.
+7. Work is done when every item of that checklist is done. That includes linting new or changed commands, agents, skills, hooks or prompts with agnix (`npx @avifen/agnix <path>`), checking OpenCode and Codex compatibility, and updating the `bin/cli.js` mappings for a new command or agent. The pre-push hook runs agnix on the changed agent configs and blocks the push on an error.
 8. Status output uses the plain-text markers `[OK]`, `[ERROR]`, `[WARN]`, `[CRITICAL]` and markdown, with no emojis or ASCII-art boxes: they cost tokens and parse worse.
 9. gh and git on Windows: escape `$` as `\$` in GraphQL queries, avoid `!=` in jq (use `== "A" or == "B"`), and prefer double quotes with escaped inner quotes over single quotes. `gh pr checks` reports `state` (`SUCCESS`, `FAILURE`, `PENDING`), not `conclusion`. The Windows shell treats `$` and `!` differently and these fail silently.
 10. Run the pre-commit and pre-push hooks; when one blocks, fix the reported cause and retry.

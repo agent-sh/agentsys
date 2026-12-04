@@ -122,7 +122,7 @@ const stateDir = '.claude';
 
 ```bash
 # Lint the new command with agnix
-npx agnix plugins/{plugin-name}/commands/new-command.md
+npx @avifen/agnix plugins/{plugin-name}/commands/new-command.md
 
 # Run tests
 npm test
@@ -135,7 +135,7 @@ npm test
 npm pack
 
 # Test installation
-npm install -g ./agentsys-*.tgz
+npm install -g ./avifen-agentsys-*.tgz
 echo "1 2 3" | agentsys  # Install all platforms
 
 # Verify command exists

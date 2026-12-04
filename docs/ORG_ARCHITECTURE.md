@@ -26,7 +26,7 @@
 | [ada-spark](https://github.com/agent-sh/ada-spark) | Ada and SPARK language skill plugin | Active |
 
 **Org**: [github.com/agent-sh](https://github.com/agent-sh)
-**npm scope**: `@agentsys` (claimed on npmjs.com, not yet used)
+**npm scope**: `@avifen` (`@avifen/agentsys`, `@avifen/agnix`). `@agentsys` is claimed on npmjs.com and unused
 **Sites**: [agentsys](https://agent-sh.github.io/agentsys/) | [agnix](https://agent-sh.github.io/agnix/)
 
 ---

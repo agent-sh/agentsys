@@ -477,7 +477,7 @@ function main(args) {
     console.log('  1. Edit the command file with real instructions');
     console.log('  2. See checklists/new-command.md for command requirements');
   }
-  console.log('  - Run agnix (npx agnix <path>) on new files to lint them');
+  console.log('  - Run agnix (npx @avifen/agnix <path>) on new files to lint them');
 
   return 0;
 }

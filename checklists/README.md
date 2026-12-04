@@ -25,7 +25,7 @@ Action-specific checklists to ensure consistency across the codebase.
 
 All checklists now include these common steps:
 - Cross-platform compatibility verification
-- Quality validation (`npx agnix <path>`, `npm test`)
+- Quality validation (`npx @avifen/agnix <path>`, `npm test`)
 - Platform-specific requirements (OpenCode labels, Codex triggers)
 
 ## Knowledge Base References

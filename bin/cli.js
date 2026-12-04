@@ -2,10 +2,10 @@
 /**
  * AgentSys CLI installer
  *
- * Install:  npm install -g agentsys@latest
+ * Install:  npm install -g @avifen/agentsys@latest
  * Run:      agentsys
- * Update:   npm update -g agentsys
- * Remove:   npm uninstall -g agentsys && agentsys --remove
+ * Update:   npm update -g @avifen/agentsys
+ * Remove:   npm uninstall -g @avifen/agentsys && agentsys --remove
  */
 
 const { execSync, execFileSync } = require('child_process');
@@ -2683,9 +2683,9 @@ Supported Platforms:
   cursor   - Cursor (global ~/.cursor/ skills + commands)
   kiro     - Kiro (global ~/.kiro/ prompts + skills + agents)
 
-Install:  npm install -g agentsys && agentsys
-Update:   npm update -g agentsys && agentsys
-Remove:   npm uninstall -g agentsys && agentsys --remove
+Install:  npm install -g @avifen/agentsys && agentsys
+Update:   npm update -g @avifen/agentsys && agentsys
+Remove:   npm uninstall -g @avifen/agentsys && agentsys --remove
 
 Docs: https://github.com/agent-sh/agentsys
 `);
@@ -2875,8 +2875,8 @@ async function main() {
   if (installDir) {
     console.log(`\nInstallation directory: ${installDir}`);
   }
-  console.log('\nTo update:  npm update -g agentsys');
-  console.log('To remove:  npm uninstall -g agentsys && agentsys --remove');
+  console.log('\nTo update:  npm update -g @avifen/agentsys');
+  console.log('To remove:  npm uninstall -g @avifen/agentsys && agentsys --remove');
   console.log('\nDocs: https://github.com/agent-sh/agentsys');
 }
 

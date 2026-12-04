@@ -109,7 +109,7 @@ The installer (`bin/cli.js`) handles:
 
 ```bash
 # Lint the new skill with agnix
-npx agnix plugins/{plugin}/skills/{skill-name}/SKILL.md
+npx @avifen/agnix plugins/{plugin}/skills/{skill-name}/SKILL.md
 
 # Validate skill name matches directory
 ls -la plugins/{plugin}/skills/{skill-name}/
@@ -128,7 +128,7 @@ Before committing:
 - [ ] `name` field: lowercase, hyphens, max 64 chars
 - [ ] `description` field: explains WHAT and WHEN
 - [ ] If agent-invoked: agent has `Skill` in tools list
-- [ ] `npx agnix` reports no errors
+- [ ] `npx @avifen/agnix` reports no errors
 
 ## Common Mistakes
 

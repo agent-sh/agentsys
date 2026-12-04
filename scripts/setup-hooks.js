@@ -48,13 +48,13 @@ if [ -n "\$config_files" ]; then
   if command -v agnix >/dev/null 2>&1; then
     AGNIX="agnix"
   else
-    AGNIX="npx --yes agnix"
+    AGNIX="npx --yes @avifen/agnix"
   fi
   # shellcheck disable=SC2086
   if ! (cd "\$REPO_ROOT" && \$AGNIX \$config_files); then
     echo ""
     echo "[ERROR] BLOCKED: agnix reported errors in the files above"
-    echo "   Fix them and push again (install agnix: npm install -g agnix)"
+    echo "   Fix them and push again (install agnix: npm install -g @avifen/agnix)"
     exit 1
   fi
   echo "[OK] agnix found no errors"

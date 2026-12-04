@@ -4,7 +4,7 @@
     "description": "A modular runtime and orchestration system for AI agents. 11 plugins, 5 agents, 14 skills - structured pipelines for Claude Code, OpenCode, Codex CLI, Cursor, and Kiro.",
     "url": "https://agent-sh.github.io/agentsys",
     "repo": "https://github.com/agent-sh/agentsys",
-    "npm": "https://www.npmjs.com/package/agentsys",
+    "npm": "https://www.npmjs.com/package/@avifen/agentsys",
     "version": "6.1.1",
     "author": "Avi Fenesh",
     "author_url": "https://github.com/avifenesh"
@@ -188,7 +188,7 @@
         "Select your platforms"
       ],
       "commands": [
-        "npm install -g agentsys",
+        "npm install -g @avifen/agentsys",
         "agentsys"
       ]
     },
@@ -327,7 +327,7 @@
     "license": "MIT",
     "author": "Avi Fenesh",
     "github_url": "https://github.com/agent-sh/agentsys",
-    "npm_url": "https://www.npmjs.com/package/agentsys",
+    "npm_url": "https://www.npmjs.com/package/@avifen/agentsys",
     "issues_url": "https://github.com/agent-sh/agentsys/issues",
     "discussions_url": "https://github.com/agent-sh/agentsys/discussions"
   }

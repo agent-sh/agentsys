@@ -22,7 +22,7 @@ OpenAI's Codex command-line interface.
 
 **Installation:**
 ```bash
-npm install -g agentsys
+npm install -g @avifen/agentsys
 agentsys --tool codex
 ```
 
@@ -42,7 +42,7 @@ Open-source AI coding assistant.
 
 **Installation:**
 ```bash
-npm install -g agentsys
+npm install -g @avifen/agentsys
 agentsys --tool opencode
 ```
 
@@ -191,7 +191,7 @@ Automatic via marketplace updates.
 
 ### Codex CLI & OpenCode
 ```bash
-npm install -g agentsys@latest
+npm install -g @avifen/agentsys@latest
 agentsys --tool codex          # Or: agentsys --tool opencode
 ```
 

@@ -44,7 +44,7 @@ Platform details (config formats, frontmatter, env vars, label limits) are in `c
 | `node bin/dev-cli.js validate opencode-install` | A real OpenCode install (not part of `validate`) |
 | `npm pack --dry-run` | The package builds |
 
-Before a release, smoke-test the installer: `npm pack`, `npm install -g ./agentsys-*.tgz`, run `agentsys`, and check each platform's install directory as `checklists/release.md` lists.
+Before a release, smoke-test the installer: `npm pack`, `npm install -g ./avifen-agentsys-*.tgz`, run `agentsys`, and check each platform's install directory as `checklists/release.md` lists.
 
 If this skill or a checklist no longer matches the code, fix it in the same change.
 

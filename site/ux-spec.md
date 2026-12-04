@@ -402,7 +402,7 @@ Tab styling matches Commands section tab bar but smaller scale:
 
 **npm tab:**
 ```bash
-npm install -g agentsys && agentsys
+npm install -g @avifen/agentsys && agentsys
 ```
 Below the code block: "Interactive installer for Claude Code, OpenCode, and Codex CLI." in 14px, `rgba(255, 255, 255, 0.5)`.
 

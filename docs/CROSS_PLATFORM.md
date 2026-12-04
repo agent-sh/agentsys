@@ -60,7 +60,7 @@ For OpenCode and Codex CLI, the installer adapts the platform argument handling 
 ### Option 2: npm Global Install
 
 ```bash
-npm install -g agentsys@latest
+npm install -g @avifen/agentsys@latest
 agentsys  # Select option 1 for Claude Code
 
 # Or non-interactive:
@@ -107,7 +107,7 @@ claude --plugin-dir ./deslop
 ### Option 1: npm Global Install (Recommended)
 
 ```bash
-npm install -g agentsys@latest
+npm install -g @avifen/agentsys@latest
 agentsys  # Select option 2 for OpenCode
 
 # Or non-interactive:
@@ -191,7 +191,7 @@ When invoked, you should:
 ### Option 1: npm Global Install (Recommended)
 
 ```bash
-npm install -g agentsys@latest
+npm install -g @avifen/agentsys@latest
 agentsys  # Select option 3 for Codex CLI
 
 # Or non-interactive:
@@ -308,13 +308,13 @@ The plugin auto-detects the platform and uses the appropriate directory. Overrid
 
 ### From Claude Code to OpenCode
 
-1. Run: `npm install -g agentsys && agentsys --tool opencode`
+1. Run: `npm install -g @avifen/agentsys && agentsys --tool opencode`
 2. State files will be created fresh in `.opencode/`
 3. Or copy state: `cp -r .claude/* .opencode/`
 
 ### From Claude Code to Codex
 
-1. Run: `npm install -g agentsys && agentsys --tool codex`
+1. Run: `npm install -g @avifen/agentsys && agentsys --tool codex`
 2. State files will be created fresh in `.codex/`
 3. Or copy state: `cp -r .claude/* .codex/`
 

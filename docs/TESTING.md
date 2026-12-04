@@ -24,7 +24,7 @@ git clone https://github.com/agent-sh/agentsys.git
 cd agentsys
 
 # Install into Claude Code
-claude plugin add npm:agentsys
+claude plugin add npm:@avifen/agentsys
 # or
 ./scripts/install/claude.sh
 ```
