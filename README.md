@@ -589,7 +589,7 @@ Every command works standalone. [`/deslop`](#deslop) cleans code without needing
 npm install -g @avifen/agentsys && agentsys
 ```
 
-From the next npm release the package is `@avifen/agentsys`. The old `agentsys` package stays at 6.1.1. Both install the `agentsys` command, so remove the old one first: `npm uninstall -g agentsys`.
+From the next npm release the package is `@avifen/agentsys`. The old `agentsys` package stays at 6.1.1, and it is the one to install until that release is out. Both install the `agentsys` command, so remove the old one before you switch: `npm uninstall -g agentsys`.
 
 Interactive installer for Claude Code, OpenCode, Codex CLI, Cursor, and Kiro.
 

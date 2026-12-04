@@ -67,6 +67,13 @@ test('the vendored lib/ stays first, before any global install', () => {
 });
 
 test('the not-found error names the package to install', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', 'lib', 'agentsys.js'), 'utf8');
-  expect(source).toContain('npm install -g @avifen/agentsys');
+  jest.isolateModules(() => {
+    const exists = jest.spyOn(fs, 'existsSync').mockReturnValue(false);
+    try {
+      const { findAgentsysLib } = require('../lib/agentsys');
+      expect(() => findAgentsysLib()).toThrow(/npm install -g @avifen\/agentsys\)/);
+    } finally {
+      exists.mockRestore();
+    }
+  });
 });
