@@ -108,6 +108,8 @@ npm uninstall -g @avifen/agentsys  # Remove npm package
 agentsys --remove                  # Clean up configs
 ```
 
+Coming from the unscoped `agentsys` package: both install the `agentsys` command, so remove the old one before you switch - `npm uninstall -g agentsys`, then `npm install -g @avifen/agentsys@latest`.
+
 ---
 
 ## Alternative Installation Methods
