@@ -256,7 +256,8 @@ node scripts/graduate-plugin.js <plugin-name>
 
 **User update:**
 ```bash
-npm update -g @avifen/agentsys
+npm uninstall -g agentsys  # Once, if the old unscoped package is installed
+npm install -g @avifen/agentsys@latest
 agentsys  # Re-run installer
 ```
 

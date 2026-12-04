@@ -191,6 +191,7 @@ Automatic via marketplace updates.
 
 ### Codex CLI & OpenCode
 ```bash
+npm uninstall -g agentsys      # Once, if the old unscoped package is installed
 npm install -g @avifen/agentsys@latest
 agentsys --tool codex          # Or: agentsys --tool opencode
 ```
