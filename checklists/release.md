@@ -47,7 +47,7 @@ git status                  # No uncommitted changes
 ```bash
 # Build and install for all platforms
 npm pack
-npm install -g ./agentsys-*.tgz
+npm install -g ./avifen-agentsys-*.tgz
 echo "1 2 3" | agentsys
 ```
 
@@ -94,6 +94,6 @@ git push origin vX.Y.Z-rc.1    # or vX.Y.Z-beta.1
 
 ## Post-Release Verification
 
-- [ ] `npm view agentsys version` shows new version
+- [ ] `npm view @avifen/agentsys version` shows new version
 - [ ] GitHub Releases page has new release
 - [ ] `agentsys --version` shows new version after `npm update -g`

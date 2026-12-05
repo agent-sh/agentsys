@@ -53,9 +53,11 @@ Add the marketplace and install plugins directly in Claude Code:
 Interactive installer for Claude Code, OpenCode, Codex CLI, Cursor, and Kiro:
 
 ```bash
-npm install -g agentsys@latest
+npm install -g @avifen/agentsys@latest
 agentsys
 ```
+
+From the next npm release the package is `@avifen/agentsys`. The old `agentsys` package stays at 6.1.1, and it is the one to install until that release is out. Both install the `agentsys` command, so remove the old one before you switch: `npm uninstall -g agentsys`.
 
 Select one or more platforms when prompted:
 ```
@@ -109,10 +111,12 @@ Use `--no-strip` or `-ns` to include models if your OpenCode setup has proper mo
 
 **Commands:**
 ```bash
-npm update -g agentsys       # Update
-npm uninstall -g agentsys    # Remove npm package
-agentsys --remove            # Clean up configs
+npm update -g @avifen/agentsys     # Update
+npm uninstall -g @avifen/agentsys  # Remove npm package
+agentsys --remove                  # Clean up configs
 ```
+
+Coming from the unscoped `agentsys` package: both install the `agentsys` command, so remove the old one before you switch - `npm uninstall -g agentsys`, then `npm install -g @avifen/agentsys@latest`.
 
 ---
 
@@ -159,7 +163,7 @@ This script uses local source files (not npm package), installs Claude in develo
 Use the npm installer (recommended):
 
 ```bash
-npm install -g agentsys@latest
+npm install -g @avifen/agentsys@latest
 agentsys
 ```
 

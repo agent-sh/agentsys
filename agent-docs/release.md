@@ -182,10 +182,10 @@ Provenance requires:
 
 The workflow provides a summary, but you can also verify manually:
 
-- [ ] npm package published: `npm view agentsys version`
+- [ ] npm package published: `npm view @avifen/agentsys version`
 - [ ] GitHub release created: check Releases page
 - [ ] Provenance visible on npm package page
-- [ ] Claude Code can install: `claude plugin add npm:agentsys`
+- [ ] Claude Code can install: `claude plugin add npm:@avifen/agentsys`
 
 ---
 
@@ -202,7 +202,7 @@ Update any mismatched files.
 ### npm publish fails
 
 - Verify `NPM_TOKEN` secret is set and valid
-- Check npm account has publish access to `agentsys`
+- Check npm account has publish access to `@avifen/agentsys`
 - For scoped packages, ensure `--access public` is set
 
 ### Tag already exists

@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/agentsys"><img src="https://img.shields.io/npm/v/agentsys.svg" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/agentsys"><img src="https://img.shields.io/npm/dm/agentsys.svg" alt="npm downloads"></a>
+  <a href="https://www.npmjs.com/package/@avifen/agentsys"><img src="https://img.shields.io/npm/v/@avifen/agentsys.svg" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@avifen/agentsys"><img src="https://img.shields.io/npm/dm/@avifen/agentsys.svg" alt="npm downloads"></a>
   <a href="https://github.com/agent-sh/agentsys/actions/workflows/ci.yml"><img src="https://github.com/agent-sh/agentsys/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/agent-sh/agentsys/stargazers"><img src="https://img.shields.io/github/stars/agent-sh/agentsys.svg" alt="GitHub stars"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
@@ -1174,8 +1174,10 @@ Every command works standalone. [`/deslop`](#deslop) cleans code without needing
 ### All Platforms (npm)
 
 ```bash
-npm install -g agentsys && agentsys
+npm install -g @avifen/agentsys && agentsys
 ```
+
+The npm package is `@avifen/agentsys`. It was `agentsys` up to 6.1.1; that name gets no further releases for now. If the old package is installed globally, run `npm uninstall -g agentsys` first - both install the `agentsys` command.
 
 Interactive installer for Claude Code, OpenCode, Codex CLI, Cursor, and Kiro.
 
